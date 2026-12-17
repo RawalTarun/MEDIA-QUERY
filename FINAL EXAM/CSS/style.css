@@ -1,0 +1,251 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+    display: flex;
+    position: relative;
+
+}
+
+.logo img {
+    width: 100px;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    padding: 8px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 17px;
+
+
+    margin-right: 20px;
+}
+
+.nav1 a {
+    color: white;
+    margin-right: 30px;
+    text-decoration: none;
+    position: absolute;
+    left: 40%;
+    word-spacing: 45px;
+    padding-top: 19px;
+}
+
+.nav2 a {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    right: 200px;
+    word-spacing: 5px;
+    padding-top: 19px;
+
+
+}
+
+.cart {
+    color: yellow;
+}
+
+.nav3 a {
+    width: 160px;
+    height: 60px;
+    background-color: #3b20ff;
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    padding-top: 19px;
+    word-spacing: 15px;
+
+}
+
+.nav3-w {
+    color: grey;
+}
+
+.header2 {
+    width: 100%;
+    height: 60px;
+    position: relative;
+}
+
+.head-section {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 14px 50px;
+    gap: 70px;
+    color: grey;
+}
+
+.ri-search-line {
+    color: #000000;
+    position: absolute;
+    top: 18px;
+    right: 20%;
+    font-size: 20px;
+    color: grey;
+
+}
+
+.poster img {
+    width: 100%;
+    height: 600px;
+    background-color: #272a37;
+    position: relative;
+    margin-bottom: 25px;
+
+}
+
+.shoe-title {
+    position: absolute;
+    top: 25%;
+    left: 60%;
+    color: black;
+    font-size: 20px;
+
+
+}
+
+.shoe-title p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.btn-1 {
+    width: 110px;
+    height: 40px;
+    position: absolute;
+    right: 15%;
+    top: 45%;
+    background-color: #df4c42;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px solid black;
+
+}
+
+.category-section {
+    width: 100%;
+    min-height: 300px;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    line-height: 1.8;
+}
+
+.category-section p {
+    color: grey;
+}
+
+
+.shoes-section {
+    width: 100%;
+    min-height: 200px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    position: relative;
+
+}
+
+.shoes {
+    width: 300px;
+    min-height: 350px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.shoes img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+
+
+.shoes h3 {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.shoes p {
+    font-size: 18px;
+    color: #df4c42;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.shoes h5 {
+    color: grey;
+    font-style: italic;
+
+}
+
+.left-arrow,
+.right-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 35px;
+    color: #086995;
+    cursor: pointer;
+}
+
+.left-arrow {
+    left: 15px;
+}
+
+.right-arrow {
+    right: 15px;
+}
+
+.footer {
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    color: white;
+    word-spacing: 7px;
+
+}
+
+.social-media {
+    display: flex;
+
+    gap: 20px;
+    font-size: 22px;
+    cursor: pointer;
+    margin-left: 50px;
+}
+
+.f3 {
+    display: flex;
+    justify-content: end;
+}
