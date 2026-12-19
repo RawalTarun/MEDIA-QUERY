@@ -8,26 +8,26 @@ A modern and responsive Coffee Shop Website built using HTML and CSS. This proje
 
 ## 📸 Website Preview
 
-### Homepage
+### Screenshot 1
+![Website Preview 1](./SCREENSHOT/Screenshot%202026-12-19%20at%205.58.59%20PM.png)
 
+### Screenshot 2
+![Website Preview 2](./SCREENSHOT/Screenshot%202026-12-19%20at%205.59.18%20PM.png)
 
+### Screenshot 3
+![Website Preview 3](./SCREENSHOT/Screenshot%202026-12-19%20at%205.59.48%20PM.png)
 
-### Top Categories
+### Screenshot 4
+![Website Preview 4](./SCREENSHOT/Screenshot%202026-12-19%20at%205.59.54%20PM.png)
 
+### Screenshot 5
+![Website Preview 5](./SCREENSHOT/Screenshot%202026-12-19%20at%206.00.22%20PM.png)
 
+### Screenshot 6
+![Website Preview 6](./SCREENSHOT/Screenshot%202026-12-19%20at%206.00.38%20PM.png)
 
-### Milkshake Collection
-
-
-
-### Latest Blog
-
-
-
-### Mobile Responsive View
-
-
-
+### Screenshot 7
+![Website Preview 7](./SCREENSHOT/Screenshot%202026-12-19%20at%206.00.43%20PM.png)
 ## ✨ Features
 
 - Modern and attractive coffee shop UI.
