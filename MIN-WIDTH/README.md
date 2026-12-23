@@ -21,6 +21,11 @@ A responsive coffee website built using **HTML and CSS**. The website features a
 
 ### 3. Blog Section and Footer
 ![Blog Section and Footer](images/blog-footer.webp)
+### Tablet View
+![Tablet View](images/tablet-view.png)
+
+### Mobile View
+![Mobile View](images/mobile-view.png)
 
 ## 🛠️ Built With
 
