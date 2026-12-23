@@ -43,7 +43,7 @@ COFFEE-SOLUTION/
 ├── index.html
 ├── CSS/
 │   ├── style.css
-│   └── min-media.css
+│   └── max-media.css
 └── images/
     ├── homepage.webp
     ├── categories-products.webp
