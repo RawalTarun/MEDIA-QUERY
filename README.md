@@ -1,98 +1,56 @@
-# ☕ Coffee Solution – Coffee Shop Website
+# ☕ Coffee Solution
 
-A modern and responsive Coffee Shop Website built using HTML and CSS. This project features an attractive coffee-themed design with product categories, milkshake cards, latest blogs and a stylish footer.
-
-## 🌐 Live Preview
-
-(http://127.0.0.1:5500/index.html)
-
-## 📸 Website Preview
-
-### Homepage
-
-
-
-### Top Categories
-
-
-
-### Milkshake Collection
-
-
-
-### Latest Blog
-
-
-
-### Mobile Responsive View
-
-
+A responsive coffee website built using **HTML and CSS**. The website features a coffee-themed landing page, drink categories, milkshake products, a blog section, and a footer with social links.
 
 ## ✨ Features
 
-- Modern and attractive coffee shop UI.
-- Responsive navigation bar.
-- Beautiful hero banner section.
-- Top coffee categories with images.
-- Milkshake product cards with prices and likes.
-- Latest blog section.
-- Social media icons.
-- Custom typography using Google Fonts.
-- Responsive layout using CSS Media Queries.
+- Coffee-themed homepage with navigation bar and hero section
+- Top categories featuring popular drinks
+- Milkshake product cards with likes, prices, and Buy Now buttons
+- Latest blog section with coffee-related articles
+- Footer with product, category, company, and social media links
+- Responsive layout using CSS media queries
 
-## 🛠️ Technologies Used
+## 🖥️ Screenshots
+
+### 1. Homepage
+![Coffee Solution Homepage](images/homepage.webp)
+
+### 2. Categories and Products
+![Top Categories and Milkshake Products](images/categories-products.webp)
+
+### 3. Blog Section and Footer
+![Blog Section and Footer](images/blog-footer.webp)
+
+## 🛠️ Built With
 
 - HTML5
 - CSS3
-- CSS Flexbox
-- CSS Grid
-- Media Queries
+- CSS Media Queries
+- Remix Icon
 - Google Fonts
-- Remix Icons
 
-## 📂 Project Structure
+## 📁 Project Files
 
 ```text
 COFFEE-SOLUTION/
-│
 ├── index.html
-│
 ├── CSS/
 │   ├── style.css
 │   └── min-media.css
-│
-├── PNG/
-│   ├── Coffee Logo.png
-│   └── Website Images
-│
-├── screenshots/
-│   ├── homepage.png
-│   ├── categories.png
-│   ├── milkshakes.png
-│   ├── blog.png
-│   └── mobile.png
-│
-└── README.md
+└── images/
+    ├── homepage.webp
+    ├── categories-products.webp
+    └── blog-footer.webp
 ```
 
-## 🚀 How to Run
+## 🚀 Run Locally
 
 1. Download or clone this repository.
-2. Open the project folder in VS Code.
+2. Open the project folder in Visual Studio Code.
 3. Open `index.html`.
-4. Run the project using Live Server.
-5. Explore the Coffee Solution website.
-
-## 📱 Responsive Design
-
-The website uses CSS Media Queries to adjust its layout for different screen sizes, including mobile, tablet and desktop devices.
-
-## 👨‍💻 Author
-
-RAWALTARUN
-
-GitHub: [https://github.com/RawalTarun](https://github.com/RawalTarun)
+4. Run it with Live Server.
 
 ---
 
-© 2026 Coffee Solution. All Rights Reserved.
+**© 2026 Coffee Solution. All Rights Reserved.**

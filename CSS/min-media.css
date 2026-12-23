@@ -53,7 +53,7 @@
     .top-categories {
 
 
-        min-height: 950px;
+        min-height: 850px;
     }
 
 
@@ -65,18 +65,25 @@
         padding-left: 15px;
     }
 
-    .tc-card,
-    .tc-card2 {
+    .tc-card {
         max-width: 330px;
         height: 250px;
         margin-bottom: 10px;
         border-radius: none;
     }
 
-    .tc-card3 {
-        width: 350px;
-        height: 250px;
+    .tc-card2 {
+        max-width: 330px;
+        height: 280px;
         margin-bottom: 10px;
+        border-radius: none;
+    }
+
+    .tc-card3 {
+        width: 330px;
+        height: 350px;
+        margin-bottom: 10px;
+
 
     }
 
@@ -85,12 +92,13 @@
         width: 140px;
         height: 180PX;
         left: 30%;
-        bottom: 23%
+        bottom: 28%
     }
 
     .tc-card3 img {
 
-        width: 330px;
+        width: 310px;
+        height: 210px;
 
     }
 
@@ -109,7 +117,7 @@
 
     .card-content2 {
         height: 50px;
-        bottom: 16px;
+        bottom: 24px;
         left: 0;
         color: black;
         font-weight: 300;
@@ -135,6 +143,10 @@
         top: 80%;
     }
 
+    .card-content3 {
+        bottom: ;
+    }
+
     .footer-line {
         width: 100%;
         left: 0;
@@ -154,6 +166,10 @@
         line-height: normal;
         margin-bottom: 20px;
         font-weight: 0;
+    }
+
+    .f-1 h3 {
+        font-weight: normal;
     }
 
     .terms-condition {
@@ -196,6 +212,13 @@
 
     }
 
+    .top-categories h2 {
+        font-size: 33px;
+        margin-top: 0;
+
+    }
+
+
     .content {
 
         padding: 25px 0 0 0;
@@ -230,24 +253,27 @@
 
 
     .footer-line {
-        width: 100%;
-        left: 0;
+        width: 80%;
+        left: 10%;
+
     }
 
     .footer-sec {
         display: flex;
         justify-content: space-between;
+        padding: 20px 78px 0 50px;
+
     }
 
     .terms-condition {
-        width: 100%;
+        width: 80%;
         height: 35px;
         bottom: 15px;
-        left: 0%;
+        left: 10%;
         display: flex;
         padding-top: 10px;
         border-radius: 2px;
-        border: 0.5px white solid;
+
     }
 
 
@@ -258,7 +284,7 @@
 
 
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 1024px) {
 
     .menubar {
         right: 19px;
@@ -312,10 +338,12 @@
 
     .top-categories h2 {
         font-size: 35px;
+        margin-bottom: 0;
+
     }
 
     .top-categories span {
-        font-size: 25px;
+        font-size: 22px;
 
     }
 
@@ -324,7 +352,7 @@
     }
 
     .card-content2 {
-        bottom: 18px;
+        bottom: 25px;
         font-size: 17px;
         font-weight: 300
     }
@@ -340,15 +368,22 @@
     }
 
     .footer-line {
-        width: 100%;
-        left: 0;
+        width: 80%;
+        left: 10%;
+
     }
 
     .footer-sec {
         display: flex;
         justify-content: space-between;
+        padding: 20px 138px 0 100px;
+
     }
 
+    .terms-condition strong {
+        margin-right: 10%;
+        font-size: 10px;
+    }
 
 
 }
